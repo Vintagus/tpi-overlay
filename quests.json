@@ -1,178 +1,1395 @@
 {
-  "version": 1,
+  "version": 3,
   "gameVersion": "0.5.x (Forbidden Rites) — pronto para receber Atos 5 e 6 da 1.0",
   "notes": {
-    "pt": "Arquivo editável. Para atualizar (ex.: Atos 5 e 6 da 1.0), edite o quests.json na pasta de dados (Config > Abrir pasta de dados) aumentando o 'version', ou defina uma URL de atualização.",
+    "pt": "Arquivo editável. Para atualizar (ex.: Atos 5 e 6 da 1.0), edite o quests.json na pasta de dados (Config > Abrir pasta de dados) aumentando o 'version', ou defina uma URL de atualização. Cada zona pode ter 'tip' (o que fazer/para onde ir) e 'optional'.",
     "en": "Editable file. To update (e.g. Acts 5 and 6 in 1.0), edit quests.json in the data folder (Settings > Open data folder) and bump 'version', or set an update URL."
   },
   "acts": [
     {
-      "id": "act1", "code": "G1",
-      "name": { "pt": "Ato 1", "en": "Act 1", "es": "Acto 1" },
+      "id": "act1",
+      "code": "G1",
+      "name": {
+        "pt": "Ato 1",
+        "en": "Act 1",
+        "es": "Acto 1"
+      },
       "region": "Ogham",
-      "zones": ["Clearfell Encampment", "The Riverbank", "Clearfell", "Mud Burrow", "The Grelwood", "The Red Vale", "The Grim Tangle", "Cemetery of the Eternals", "Mausoleum of the Praetor", "Tomb of the Consort", "Hunting Grounds", "Freythorn", "Ogham Farmlands", "Ogham Village", "The Manor Ramparts", "Ogham Manor"],
+      "zones": [
+        {
+          "name": "Clearfell Encampment",
+          "tip": {
+            "pt": "Pegue as missões e saia para Clearfell.",
+            "en": "Pick up quests and head out to Clearfell."
+          }
+        },
+        {
+          "name": "The Riverbank",
+          "tip": {
+            "pt": "Mate o Bloated Miller e siga para o acampamento.",
+            "en": "Kill the Bloated Miller and go to the encampment."
+          }
+        },
+        {
+          "name": "Clearfell",
+          "tip": {
+            "pt": "Mate Beira e ache a saída para o Grelwood. Mud Burrow é opcional.",
+            "en": "Kill Beira and find the way to the Grelwood. Mud Burrow is optional."
+          }
+        },
+        {
+          "name": "Mud Burrow",
+          "tip": {
+            "pt": "Opcional: mate o Devourer e volte para Clearfell.",
+            "en": "Optional: kill the Devourer and go back to Clearfell."
+          },
+          "optional": true
+        },
+        {
+          "name": "The Grelwood",
+          "tip": {
+            "pt": "Ache as entradas da Red Vale e do Grim Tangle.",
+            "en": "Find the entrances to the Red Vale and the Grim Tangle."
+          }
+        },
+        {
+          "name": "The Red Vale",
+          "tip": {
+            "pt": "Ative os obeliscos, mate o Rust King e volte ao Grelwood.",
+            "en": "Activate the obelisks, kill the Rust King, go back to the Grelwood."
+          }
+        },
+        {
+          "name": "The Grim Tangle",
+          "tip": {
+            "pt": "Mate o Rotten Druid; a saída leva ao Cemitério.",
+            "en": "Kill the Rotten Druid; the exit leads to the Cemetery."
+          }
+        },
+        {
+          "name": "Cemetery of the Eternals",
+          "tip": {
+            "pt": "Entre no Mausoléu e na Tumba, depois enfrente Lachlann.",
+            "en": "Enter the Mausoleum and the Tomb, then fight Lachlann."
+          }
+        },
+        {
+          "name": "Mausoleum of the Praetor",
+          "tip": {
+            "pt": "Mate Draven, pegue o item e volte ao Cemitério.",
+            "en": "Kill Draven, grab the item, go back to the Cemetery."
+          }
+        },
+        {
+          "name": "Tomb of the Consort",
+          "tip": {
+            "pt": "Mate Asinia, pegue o item e volte ao Cemitério.",
+            "en": "Kill Asinia, grab the item, go back to the Cemetery."
+          }
+        },
+        {
+          "name": "Hunting Grounds",
+          "tip": {
+            "pt": "Mate o Crowbell. Freythorn é opcional.",
+            "en": "Kill the Crowbell. Freythorn is optional."
+          }
+        },
+        {
+          "name": "Freythorn",
+          "tip": {
+            "pt": "Opcional: altares e King in the Mists.",
+            "en": "Optional: altars and the King in the Mists."
+          },
+          "optional": true
+        },
+        {
+          "name": "Ogham Farmlands",
+          "tip": {
+            "pt": "Ache o alaúde da Una (2 pontos de passiva) e siga para a vila.",
+            "en": "Find Una's lute (2 passive points) and go to the village."
+          }
+        },
+        {
+          "name": "Ogham Village",
+          "tip": {
+            "pt": "Mate o Executioner e siga para as Manor Ramparts.",
+            "en": "Kill the Executioner and go to the Manor Ramparts."
+          }
+        },
+        {
+          "name": "The Manor Ramparts",
+          "tip": {
+            "pt": "Atravesse até a Ogham Manor.",
+            "en": "Cross to Ogham Manor."
+          }
+        },
+        {
+          "name": "Ogham Manor",
+          "tip": {
+            "pt": "Mate Candlemass e derrote o Conde Geonor.",
+            "en": "Kill Candlemass and defeat Count Geonor."
+          }
+        }
+      ],
       "quests": [
-        { "id": "a1q1", "zone": "The Riverbank", "main": true,
-          "title": { "pt": "Chegando a Clearfell", "en": "Reaching Clearfell" },
-          "steps": { "pt": "Mate o Bloated Miller e siga para o Acampamento de Clearfell.", "en": "Kill the Bloated Miller and head to Clearfell Encampment." } },
-        { "id": "a1q2", "zone": "Clearfell", "main": true,
-          "title": { "pt": "Atravessar Clearfell", "en": "Through Clearfell" },
-          "steps": { "pt": "Mate Beira of the Rotten Pack e encontre a saída para Grelwood.", "en": "Kill Beira of the Rotten Pack and find the way to the Grelwood." } },
-        { "id": "a1q3", "zone": "Mud Burrow", "main": false,
-          "title": { "pt": "Terreno Traiçoeiro (opcional)", "en": "Treacherous Ground (optional)" },
-          "steps": { "pt": "Mate o Devourer na Mud Burrow.", "en": "Slay the Devourer in the Mud Burrow." },
-          "reward": { "pt": "Ouro + Uncut Support Gem", "en": "Gold + Uncut Support Gem" } },
-        { "id": "a1q4", "zone": "The Grelwood", "main": true,
-          "title": { "pt": "Segredos no Escuro", "en": "Secrets in the Dark" },
-          "steps": { "pt": "Explore Grelwood e abra caminho para Red Vale e Grim Tangle.", "en": "Explore the Grelwood and open the way to the Red Vale and the Grim Tangle." } },
-        { "id": "a1q5", "zone": "The Red Vale", "main": true,
-          "title": { "pt": "O Rust King", "en": "The Rust King" },
-          "steps": { "pt": "Ative os obeliscos e mate o Rust King.", "en": "Activate the obelisks and kill the Rust King." } },
-        { "id": "a1q6", "zone": "The Grim Tangle", "main": true,
-          "title": { "pt": "O Druida Podre", "en": "The Rotten Druid" },
-          "steps": { "pt": "Mate o Rotten Druid e siga para o Cemitério dos Eternos.", "en": "Kill the Rotten Druid and continue to the Cemetery of the Eternals." } },
-        { "id": "a1q7", "zone": "Cemetery of the Eternals", "main": true,
-          "title": { "pt": "Tristeza entre as Pedras", "en": "Sorrow Among Stones" },
-          "steps": { "pt": "Pegue os itens no Mausoléu (Draven) e na Tumba (Asinia), depois enfrente Lachlann.", "en": "Get the items from the Mausoleum (Draven) and the Tomb (Asinia), then fight Lachlann." } },
-        { "id": "a1q8", "zone": "Hunting Grounds", "main": true,
-          "title": { "pt": "O Rastro da Corrupção", "en": "The Trail of Corruption" },
-          "steps": { "pt": "Atravesse os Hunting Grounds e mate o Crowbell.", "en": "Cross the Hunting Grounds and kill the Crowbell." } },
-        { "id": "a1q9", "zone": "Freythorn", "main": false,
-          "title": { "pt": "Altares Sinistros (opcional)", "en": "Ominous Altars (optional)" },
-          "steps": { "pt": "Complete os rituais em Freythorn e mate o King in the Mists.", "en": "Complete the rituals in Freythorn and kill the King in the Mists." } },
-        { "id": "a1q10", "zone": "Ogham Farmlands", "main": false,
-          "title": { "pt": "O Alaúde Perdido", "en": "The Lost Lute" },
-          "steps": { "pt": "Ache o alaúde da Una nas Ogham Farmlands e entregue a ela.", "en": "Find Una's lute in Ogham Farmlands and return it to her." },
-          "reward": { "pt": "⭐ 2 pontos de passiva", "en": "⭐ 2 passive skill points" } },
-        { "id": "a1q11", "zone": "Ogham Village", "main": true,
-          "title": { "pt": "O Carrasco", "en": "The Executioner" },
-          "steps": { "pt": "Mate o Executioner e liberte os prisioneiros.", "en": "Kill the Executioner and free the prisoners." } },
-        { "id": "a1q12", "zone": "Ogham Manor", "main": true,
-          "title": { "pt": "O Lobo Louco de Ogham", "en": "The Mad Wolf of Ogham" },
-          "steps": { "pt": "Passe pelas Manor Ramparts, mate Candlemass e derrote o Conde Geonor.", "en": "Go through the Manor Ramparts, kill Candlemass and defeat Count Geonor." } }
+        {
+          "id": "a1q1",
+          "zone": "The Riverbank",
+          "main": true,
+          "title": {
+            "pt": "Chegando a Clearfell",
+            "en": "Reaching Clearfell"
+          },
+          "steps": {
+            "pt": "Mate o Bloated Miller e siga para o Acampamento de Clearfell.",
+            "en": "Kill the Bloated Miller and head to Clearfell Encampment."
+          }
+        },
+        {
+          "id": "a1q2",
+          "zone": "Clearfell",
+          "main": true,
+          "title": {
+            "pt": "Atravessar Clearfell",
+            "en": "Through Clearfell"
+          },
+          "steps": {
+            "pt": "Mate Beira of the Rotten Pack e encontre a saída para Grelwood.",
+            "en": "Kill Beira of the Rotten Pack and find the way to the Grelwood."
+          }
+        },
+        {
+          "id": "a1q3",
+          "zone": "Mud Burrow",
+          "main": false,
+          "title": {
+            "pt": "Terreno Traiçoeiro (opcional)",
+            "en": "Treacherous Ground (optional)"
+          },
+          "steps": {
+            "pt": "Mate o Devourer na Mud Burrow.",
+            "en": "Slay the Devourer in the Mud Burrow."
+          },
+          "reward": {
+            "pt": "Ouro + Uncut Support Gem",
+            "en": "Gold + Uncut Support Gem"
+          }
+        },
+        {
+          "id": "a1q4",
+          "zone": "The Grelwood",
+          "main": true,
+          "title": {
+            "pt": "Segredos no Escuro",
+            "en": "Secrets in the Dark"
+          },
+          "steps": {
+            "pt": "Explore Grelwood e abra caminho para Red Vale e Grim Tangle.",
+            "en": "Explore the Grelwood and open the way to the Red Vale and the Grim Tangle."
+          }
+        },
+        {
+          "id": "a1q5",
+          "zone": "The Red Vale",
+          "main": true,
+          "title": {
+            "pt": "O Rust King",
+            "en": "The Rust King"
+          },
+          "steps": {
+            "pt": "Ative os obeliscos e mate o Rust King.",
+            "en": "Activate the obelisks and kill the Rust King."
+          }
+        },
+        {
+          "id": "a1q6",
+          "zone": "The Grim Tangle",
+          "main": true,
+          "title": {
+            "pt": "O Druida Podre",
+            "en": "The Rotten Druid"
+          },
+          "steps": {
+            "pt": "Mate o Rotten Druid e siga para o Cemitério dos Eternos.",
+            "en": "Kill the Rotten Druid and continue to the Cemetery of the Eternals."
+          }
+        },
+        {
+          "id": "a1q7",
+          "zone": "Cemetery of the Eternals",
+          "main": true,
+          "title": {
+            "pt": "Tristeza entre as Pedras",
+            "en": "Sorrow Among Stones"
+          },
+          "steps": {
+            "pt": "Pegue os itens no Mausoléu (Draven) e na Tumba (Asinia), depois enfrente Lachlann.",
+            "en": "Get the items from the Mausoleum (Draven) and the Tomb (Asinia), then fight Lachlann."
+          }
+        },
+        {
+          "id": "a1q8",
+          "zone": "Hunting Grounds",
+          "main": true,
+          "title": {
+            "pt": "O Rastro da Corrupção",
+            "en": "The Trail of Corruption"
+          },
+          "steps": {
+            "pt": "Atravesse os Hunting Grounds e mate o Crowbell.",
+            "en": "Cross the Hunting Grounds and kill the Crowbell."
+          }
+        },
+        {
+          "id": "a1q9",
+          "zone": "Freythorn",
+          "main": false,
+          "title": {
+            "pt": "Altares Sinistros (opcional)",
+            "en": "Ominous Altars (optional)"
+          },
+          "steps": {
+            "pt": "Complete os rituais em Freythorn e mate o King in the Mists.",
+            "en": "Complete the rituals in Freythorn and kill the King in the Mists."
+          }
+        },
+        {
+          "id": "a1q10",
+          "zone": "Ogham Farmlands",
+          "main": false,
+          "title": {
+            "pt": "O Alaúde Perdido",
+            "en": "The Lost Lute"
+          },
+          "steps": {
+            "pt": "Ache o alaúde da Una nas Ogham Farmlands e entregue a ela.",
+            "en": "Find Una's lute in Ogham Farmlands and return it to her."
+          }
+        },
+        {
+          "id": "a1q11",
+          "zone": "Ogham Village",
+          "main": true,
+          "title": {
+            "pt": "O Carrasco",
+            "en": "The Executioner"
+          },
+          "steps": {
+            "pt": "Mate o Executioner e liberte os prisioneiros.",
+            "en": "Kill the Executioner and free the prisoners."
+          }
+        },
+        {
+          "id": "a1q12",
+          "zone": "Ogham Manor",
+          "main": true,
+          "title": {
+            "pt": "O Lobo Louco de Ogham",
+            "en": "The Mad Wolf of Ogham"
+          },
+          "steps": {
+            "pt": "Passe pelas Manor Ramparts, mate Candlemass e derrote o Conde Geonor.",
+            "en": "Go through the Manor Ramparts, kill Candlemass and defeat Count Geonor."
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "r1-1",
+          "zone": "Clearfell",
+          "how": {
+            "pt": "Mate Beira of the Rotten Pack",
+            "en": "Kill Beira of the Rotten Pack"
+          },
+          "reward": {
+            "pt": "+10% resist. ao frio",
+            "en": "+10% Cold Resistance"
+          },
+          "kind": "res"
+        },
+        {
+          "id": "r1-2",
+          "zone": "Hunting Grounds",
+          "how": {
+            "pt": "Mate o Crowbell",
+            "en": "Kill the Crowbell"
+          },
+          "reward": {
+            "pt": "+2 pontos de passiva",
+            "en": "+2 passive points"
+          },
+          "kind": "points"
+        },
+        {
+          "id": "r1-3",
+          "zone": "Freythorn",
+          "how": {
+            "pt": "Altares do ritual e King in the Mists",
+            "en": "Ritual altars and the King in the Mists"
+          },
+          "reward": {
+            "pt": "+30 Spirit",
+            "en": "+30 Spirit"
+          },
+          "kind": "spirit"
+        },
+        {
+          "id": "r1-4",
+          "zone": "Ogham Farmlands",
+          "how": {
+            "pt": "Ache o alaúde da Una e entregue a ela",
+            "en": "Find Una's Lute and return it to her"
+          },
+          "reward": {
+            "pt": "+2 pontos de passiva",
+            "en": "+2 passive points"
+          },
+          "kind": "points"
+        },
+        {
+          "id": "r1-5",
+          "zone": "Ogham Village",
+          "how": {
+            "pt": "Ache e entregue as Smithing Tools",
+            "en": "Find and deliver the Smithing Tools"
+          },
+          "reward": {
+            "pt": "Libera a bancada de salvage",
+            "en": "Unlocks the Salvaging Bench"
+          },
+          "kind": "other"
+        },
+        {
+          "id": "r1-6",
+          "zone": "Ogham Manor",
+          "how": {
+            "pt": "Mate Candlemass",
+            "en": "Kill Candlemass"
+          },
+          "reward": {
+            "pt": "+20 de vida máxima",
+            "en": "+20 maximum Life"
+          },
+          "kind": "life"
+        }
       ]
     },
     {
-      "id": "act2", "code": "G2",
-      "name": { "pt": "Ato 2", "en": "Act 2", "es": "Acto 2" },
+      "id": "act2",
+      "code": "G2",
+      "name": {
+        "pt": "Ato 2",
+        "en": "Act 2",
+        "es": "Acto 2"
+      },
       "region": "Vastiri",
-      "zones": ["Vastiri Outskirts", "The Ardura Caravan", "Mawdun Quarry", "Mawdun Mine", "Traitor's Passage", "The Halani Gates", "Keth", "The Lost City", "Buried Shrines", "Mastodon Badlands", "The Bone Pits", "Valley of the Titans", "The Titan Grotto", "Deshar", "Path of Mourning", "The Spires of Deshar", "The Dreadnought", "Dreadnought Vanguard"],
+      "zones": [
+        {
+          "name": "Vastiri Outskirts",
+          "tip": {
+            "pt": "Mate o Rathbreaker e entre na caravana.",
+            "en": "Kill Rathbreaker and board the caravan."
+          }
+        },
+        {
+          "name": "The Ardura Caravan",
+          "tip": {
+            "pt": "Use o mapa do deserto para viajar.",
+            "en": "Use the desert map to travel."
+          }
+        },
+        {
+          "name": "Mawdun Quarry",
+          "tip": {
+            "pt": "Siga para a Mawdun Mine.",
+            "en": "Head to the Mawdun Mine."
+          }
+        },
+        {
+          "name": "Mawdun Mine",
+          "tip": {
+            "pt": "Mate Rudja e volte à caravana.",
+            "en": "Kill Rudja and return to the caravan."
+          }
+        },
+        {
+          "name": "Traitor's Passage",
+          "tip": {
+            "pt": "Mate Balbala e siga para os Portões de Halani.",
+            "en": "Kill Balbala and go to the Halani Gates."
+          }
+        },
+        {
+          "name": "The Halani Gates",
+          "tip": {
+            "pt": "Enfrente Jamanra nos portões.",
+            "en": "Face Jamanra at the gates."
+          }
+        },
+        {
+          "name": "Keth",
+          "tip": {
+            "pt": "Mate Kabala e desça para a Lost City.",
+            "en": "Kill Kabala and go down to the Lost City."
+          }
+        },
+        {
+          "name": "The Lost City",
+          "tip": {
+            "pt": "Siga até os Buried Shrines.",
+            "en": "Go to the Buried Shrines."
+          }
+        },
+        {
+          "name": "Buried Shrines",
+          "tip": {
+            "pt": "Mate Azarian e leve a essência à caravana.",
+            "en": "Kill Azarian and take the essence to the caravan."
+          }
+        },
+        {
+          "name": "Mastodon Badlands",
+          "tip": {
+            "pt": "Siga para os Bone Pits.",
+            "en": "Go to the Bone Pits."
+          }
+        },
+        {
+          "name": "The Bone Pits",
+          "tip": {
+            "pt": "Mate Iktab e Ekbab e pegue o marfim.",
+            "en": "Kill Iktab and Ekbab and take the ivory."
+          }
+        },
+        {
+          "name": "Valley of the Titans",
+          "tip": {
+            "pt": "Ative os relicários e entre na Titan Grotto.",
+            "en": "Activate the reliquaries and enter the Titan Grotto."
+          }
+        },
+        {
+          "name": "The Titan Grotto",
+          "tip": {
+            "pt": "Mate Zalmarath.",
+            "en": "Kill Zalmarath."
+          }
+        },
+        {
+          "name": "Deshar",
+          "tip": {
+            "pt": "Siga pelo Path of Mourning.",
+            "en": "Follow the Path of Mourning."
+          }
+        },
+        {
+          "name": "Path of Mourning",
+          "tip": {
+            "pt": "Siga para as Spires of Deshar.",
+            "en": "Go to the Spires of Deshar."
+          }
+        },
+        {
+          "name": "The Spires of Deshar",
+          "tip": {
+            "pt": "Mate Tor Gul.",
+            "en": "Kill Tor Gul."
+          }
+        },
+        {
+          "name": "The Dreadnought",
+          "tip": {
+            "pt": "Atravesse até a Dreadnought Vanguard.",
+            "en": "Cross to the Dreadnought Vanguard."
+          }
+        },
+        {
+          "name": "Dreadnought Vanguard",
+          "tip": {
+            "pt": "Derrote Jamanra.",
+            "en": "Defeat Jamanra."
+          }
+        }
+      ],
       "quests": [
-        { "id": "a2q1", "zone": "Vastiri Outskirts", "main": true,
-          "title": { "pt": "Conquistando Passagem", "en": "Earning Passage" },
-          "steps": { "pt": "Mate o Rathbreaker e fale com o Hooded One para entrar na Caravana.", "en": "Kill Rathbreaker and talk to the Hooded One to board the Caravan." } },
-        { "id": "a2q2", "zone": "Mawdun Mine", "main": true,
-          "title": { "pt": "Minas de Mawdun", "en": "Mawdun Mine" },
-          "steps": { "pt": "Passe pela pedreira e mate Rudja na mina.", "en": "Go through the quarry and kill Rudja in the mine." } },
-        { "id": "a2q3", "zone": "Traitor's Passage", "main": true,
-          "title": { "pt": "Passagem do Traidor", "en": "Traitor's Passage" },
-          "steps": { "pt": "Mate Balbala e siga para os Portões de Halani.", "en": "Kill Balbala and continue to the Halani Gates." } },
-        { "id": "a2q4", "zone": "The Halani Gates", "main": true,
-          "title": { "pt": "Os Portões de Halani", "en": "The Halani Gates" },
-          "steps": { "pt": "Enfrente Jamanra nos portões. Depois use o Mapa do Deserto na caravana.", "en": "Face Jamanra at the gates. Then use the Desert Map at the caravan." } },
-        { "id": "a2q5", "zone": "Keth", "main": true,
-          "title": { "pt": "A Cidade das Sete Águas", "en": "The City of Seven Waters" },
-          "steps": { "pt": "Explore Keth, mate Kabala e desça até a Lost City / Buried Shrines.", "en": "Explore Keth, kill Kabala and go down to the Lost City / Buried Shrines." } },
-        { "id": "a2q6", "zone": "Buried Shrines", "main": true,
-          "title": { "pt": "Coração de Keth", "en": "Heart of Keth" },
-          "steps": { "pt": "Mate Azarian e pegue a essência para a caravana.", "en": "Kill Azarian and take the essence back to the caravan." } },
-        { "id": "a2q7", "zone": "The Bone Pits", "main": true,
-          "title": { "pt": "Um Roubo de Marfim", "en": "A Theft of Ivory" },
-          "steps": { "pt": "Atravesse as Mastodon Badlands, mate Iktab e Ekbab nos Bone Pits e pegue o marfim.", "en": "Cross the Mastodon Badlands, kill Iktab and Ekbab in the Bone Pits and take the ivory." } },
-        { "id": "a2q8", "zone": "Valley of the Titans", "main": true,
-          "title": { "pt": "Uma Coroa de Pedra", "en": "A Crown of Stone" },
-          "steps": { "pt": "Ative os relicários, entre na Titan Grotto e mate Zalmarath.", "en": "Activate the reliquaries, enter the Titan Grotto and kill Zalmarath." } },
-        { "id": "a2q9", "zone": "The Spires of Deshar", "main": true,
-          "title": { "pt": "As Torres de Deshar", "en": "The Spires of Deshar" },
-          "steps": { "pt": "De Deshar, siga o Path of Mourning até as Spires e mate Tor Gul.", "en": "From Deshar, follow the Path of Mourning to the Spires and kill Tor Gul." } },
-        { "id": "a2q10", "zone": "Dreadnought Vanguard", "main": true,
-          "title": { "pt": "O Dreadnought", "en": "The Dreadnought" },
-          "steps": { "pt": "Atravesse o Dreadnought e derrote Jamanra de vez.", "en": "Cross the Dreadnought and defeat Jamanra for good." } }
+        {
+          "id": "a2q1",
+          "zone": "Vastiri Outskirts",
+          "main": true,
+          "title": {
+            "pt": "Conquistando Passagem",
+            "en": "Earning Passage"
+          },
+          "steps": {
+            "pt": "Mate o Rathbreaker e fale com o Hooded One para entrar na Caravana.",
+            "en": "Kill Rathbreaker and talk to the Hooded One to board the Caravan."
+          }
+        },
+        {
+          "id": "a2q2",
+          "zone": "Mawdun Mine",
+          "main": true,
+          "title": {
+            "pt": "Minas de Mawdun",
+            "en": "Mawdun Mine"
+          },
+          "steps": {
+            "pt": "Passe pela pedreira e mate Rudja na mina.",
+            "en": "Go through the quarry and kill Rudja in the mine."
+          }
+        },
+        {
+          "id": "a2q3",
+          "zone": "Traitor's Passage",
+          "main": true,
+          "title": {
+            "pt": "Passagem do Traidor",
+            "en": "Traitor's Passage"
+          },
+          "steps": {
+            "pt": "Mate Balbala e siga para os Portões de Halani.",
+            "en": "Kill Balbala and continue to the Halani Gates."
+          }
+        },
+        {
+          "id": "a2q4",
+          "zone": "The Halani Gates",
+          "main": true,
+          "title": {
+            "pt": "Os Portões de Halani",
+            "en": "The Halani Gates"
+          },
+          "steps": {
+            "pt": "Enfrente Jamanra nos portões. Depois use o Mapa do Deserto na caravana.",
+            "en": "Face Jamanra at the gates. Then use the Desert Map at the caravan."
+          }
+        },
+        {
+          "id": "a2q5",
+          "zone": "Keth",
+          "main": true,
+          "title": {
+            "pt": "A Cidade das Sete Águas",
+            "en": "The City of Seven Waters"
+          },
+          "steps": {
+            "pt": "Explore Keth, mate Kabala e desça até a Lost City / Buried Shrines.",
+            "en": "Explore Keth, kill Kabala and go down to the Lost City / Buried Shrines."
+          }
+        },
+        {
+          "id": "a2q6",
+          "zone": "Buried Shrines",
+          "main": true,
+          "title": {
+            "pt": "Coração de Keth",
+            "en": "Heart of Keth"
+          },
+          "steps": {
+            "pt": "Mate Azarian e pegue a essência para a caravana.",
+            "en": "Kill Azarian and take the essence back to the caravan."
+          }
+        },
+        {
+          "id": "a2q7",
+          "zone": "The Bone Pits",
+          "main": true,
+          "title": {
+            "pt": "Um Roubo de Marfim",
+            "en": "A Theft of Ivory"
+          },
+          "steps": {
+            "pt": "Atravesse as Mastodon Badlands, mate Iktab e Ekbab nos Bone Pits e pegue o marfim.",
+            "en": "Cross the Mastodon Badlands, kill Iktab and Ekbab in the Bone Pits and take the ivory."
+          }
+        },
+        {
+          "id": "a2q8",
+          "zone": "Valley of the Titans",
+          "main": true,
+          "title": {
+            "pt": "Uma Coroa de Pedra",
+            "en": "A Crown of Stone"
+          },
+          "steps": {
+            "pt": "Ative os relicários, entre na Titan Grotto e mate Zalmarath.",
+            "en": "Activate the reliquaries, enter the Titan Grotto and kill Zalmarath."
+          }
+        },
+        {
+          "id": "a2q9",
+          "zone": "The Spires of Deshar",
+          "main": true,
+          "title": {
+            "pt": "As Torres de Deshar",
+            "en": "The Spires of Deshar"
+          },
+          "steps": {
+            "pt": "De Deshar, siga o Path of Mourning até as Spires e mate Tor Gul.",
+            "en": "From Deshar, follow the Path of Mourning to the Spires and kill Tor Gul."
+          }
+        },
+        {
+          "id": "a2q10",
+          "zone": "Dreadnought Vanguard",
+          "main": true,
+          "title": {
+            "pt": "O Dreadnought",
+            "en": "The Dreadnought"
+          },
+          "steps": {
+            "pt": "Atravesse o Dreadnought e derrote Jamanra de vez.",
+            "en": "Cross the Dreadnought and defeat Jamanra for good."
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "r2-1",
+          "zone": "Keth",
+          "how": {
+            "pt": "Mate Kabala, Constrictor Queen",
+            "en": "Kill Kabala, Constrictor Queen"
+          },
+          "reward": {
+            "pt": "+2 pontos de passiva",
+            "en": "+2 passive points"
+          },
+          "kind": "points"
+        },
+        {
+          "id": "r2-2",
+          "zone": "Valley of the Titans",
+          "how": {
+            "pt": "Entregue a relíquia no altar",
+            "en": "Deliver the relic to the altar"
+          },
+          "reward": {
+            "pt": "+1 slot de charm + bônus de charm (trocável)",
+            "en": "+1 charm slot + charm bonus (swappable)"
+          },
+          "kind": "choice"
+        },
+        {
+          "id": "r2-3",
+          "zone": "Deshar",
+          "how": {
+            "pt": "Ache a Final Letter no corpo e entregue ao Shambrin",
+            "en": "Take the Final Letter from the corpse to Shambrin"
+          },
+          "reward": {
+            "pt": "+2 pontos de passiva",
+            "en": "+2 passive points"
+          },
+          "kind": "points"
+        },
+        {
+          "id": "r2-4",
+          "zone": "The Spires of Deshar",
+          "how": {
+            "pt": "Use o santuário das Sisters of Garukhan",
+            "en": "Use the Sisters of Garukhan shrine"
+          },
+          "reward": {
+            "pt": "+10% resist. a raio",
+            "en": "+10% Lightning Resistance"
+          },
+          "kind": "res"
+        }
       ]
     },
     {
-      "id": "act3", "code": "G3",
-      "name": { "pt": "Ato 3", "en": "Act 3", "es": "Acto 3" },
+      "id": "act3",
+      "code": "G3",
+      "name": {
+        "pt": "Ato 3",
+        "en": "Act 3",
+        "es": "Acto 3"
+      },
       "region": "Utzaal",
-      "zones": ["Sandswept Marsh", "Ziggurat Encampment", "Jungle Ruins", "The Venom Crypts", "Chimeral Wetlands", "Jiquani's Machinarium", "Jiquani's Sanctum", "The Infested Barrens", "The Azak Bog", "The Matlan Waterways", "The Drowned City", "The Molten Vault", "The Apex of Filth", "Temple of Kopec", "Utzaal", "Aggorat", "The Black Chambers"],
+      "zones": [
+        {
+          "name": "Sandswept Marsh",
+          "tip": {
+            "pt": "Atravesse até o Acampamento do Zigurate.",
+            "en": "Cross to the Ziggurat Encampment."
+          }
+        },
+        {
+          "name": "Ziggurat Encampment",
+          "tip": {
+            "pt": "Pegue as missões e siga para as Jungle Ruins.",
+            "en": "Pick up quests and go to the Jungle Ruins."
+          }
+        },
+        {
+          "name": "Jungle Ruins",
+          "tip": {
+            "pt": "Mate Mighty Silverfist. Saídas: Venom Crypts e Chimeral Wetlands.",
+            "en": "Kill Mighty Silverfist. Exits: Venom Crypts and Chimeral Wetlands."
+          }
+        },
+        {
+          "name": "The Venom Crypts",
+          "tip": {
+            "pt": "Pegue o veneno e volte.",
+            "en": "Get the venom and go back."
+          },
+          "optional": true
+        },
+        {
+          "name": "Chimeral Wetlands",
+          "tip": {
+            "pt": "Mate Xyclucian. Entrada do Trial of Chaos fica aqui.",
+            "en": "Kill Xyclucian. The Trial of Chaos entrance is here."
+          }
+        },
+        {
+          "name": "Jiquani's Machinarium",
+          "tip": {
+            "pt": "Ligue os geradores e mate Blackjaw.",
+            "en": "Power the generators and kill Blackjaw."
+          }
+        },
+        {
+          "name": "Jiquani's Sanctum",
+          "tip": {
+            "pt": "Mate Zicoatl.",
+            "en": "Kill Zicoatl."
+          }
+        },
+        {
+          "name": "The Infested Barrens",
+          "tip": {
+            "pt": "Siga para o Azak Bog e as Matlan Waterways.",
+            "en": "Go to the Azak Bog and the Matlan Waterways."
+          }
+        },
+        {
+          "name": "The Azak Bog",
+          "tip": {
+            "pt": "Opcional: mate Ignagduk.",
+            "en": "Optional: kill Ignagduk."
+          },
+          "optional": true
+        },
+        {
+          "name": "The Matlan Waterways",
+          "tip": {
+            "pt": "Abra as comportas e entre na Drowned City.",
+            "en": "Open the sluices and enter the Drowned City."
+          }
+        },
+        {
+          "name": "The Drowned City",
+          "tip": {
+            "pt": "Vá para a Apex of Filth e a Molten Vault.",
+            "en": "Go to the Apex of Filth and the Molten Vault."
+          }
+        },
+        {
+          "name": "The Molten Vault",
+          "tip": {
+            "pt": "Pegue o que precisa e volte.",
+            "en": "Grab what you need and go back."
+          }
+        },
+        {
+          "name": "The Apex of Filth",
+          "tip": {
+            "pt": "Mate a Queen of Filth.",
+            "en": "Kill the Queen of Filth."
+          }
+        },
+        {
+          "name": "Temple of Kopec",
+          "tip": {
+            "pt": "Suba o templo e mate Ketzuli.",
+            "en": "Climb the temple and kill Ketzuli."
+          }
+        },
+        {
+          "name": "Utzaal",
+          "tip": {
+            "pt": "Mate Viper Napuatzi e siga por Aggorat.",
+            "en": "Kill Viper Napuatzi and go through Aggorat."
+          }
+        },
+        {
+          "name": "Aggorat",
+          "tip": {
+            "pt": "Siga para as Black Chambers.",
+            "en": "Go to the Black Chambers."
+          }
+        },
+        {
+          "name": "The Black Chambers",
+          "tip": {
+            "pt": "Derrote Doryani.",
+            "en": "Defeat Doryani."
+          }
+        }
+      ],
       "quests": [
-        { "id": "a3q1", "zone": "Sandswept Marsh", "main": true,
-          "title": { "pt": "O Pântano", "en": "The Marsh" },
-          "steps": { "pt": "Atravesse o Sandswept Marsh até o Acampamento do Zigurate.", "en": "Cross the Sandswept Marsh to the Ziggurat Encampment." } },
-        { "id": "a3q2", "zone": "Jungle Ruins", "main": true,
-          "title": { "pt": "Ruínas da Selva", "en": "Jungle Ruins" },
-          "steps": { "pt": "Mate Mighty Silverfist e abra caminho para Venom Crypts e Chimeral Wetlands.", "en": "Kill Mighty Silverfist and open the way to the Venom Crypts and Chimeral Wetlands." } },
-        { "id": "a3q3", "zone": "The Venom Crypts", "main": false,
-          "title": { "pt": "Os Mortos Rastejantes", "en": "The Slithering Dead" },
-          "steps": { "pt": "Pegue o veneno nas Venom Crypts e leve ao acampamento.", "en": "Get the venom in the Venom Crypts and bring it to camp." } },
-        { "id": "a3q4", "zone": "Chimeral Wetlands", "main": true,
-          "title": { "pt": "Charcos Quiméricos", "en": "Chimeral Wetlands" },
-          "steps": { "pt": "Mate Xyclucian. Aqui fica a entrada do Trial of Chaos (ascensão).", "en": "Kill Xyclucian. The Trial of Chaos (ascendancy) entrance is here." } },
-        { "id": "a3q5", "zone": "Jiquani's Sanctum", "main": true,
-          "title": { "pt": "A Máquina de Jiquani", "en": "Jiquani's Machine" },
-          "steps": { "pt": "Ligue os geradores no Machinarium (Blackjaw) e mate Zicoatl no Sanctum.", "en": "Power the generators in the Machinarium (Blackjaw) and kill Zicoatl in the Sanctum." } },
-        { "id": "a3q6", "zone": "The Azak Bog", "main": false,
-          "title": { "pt": "O Pântano de Azak", "en": "The Azak Bog" },
-          "steps": { "pt": "Mate Ignagduk no Azak Bog.", "en": "Kill Ignagduk in the Azak Bog." } },
-        { "id": "a3q7", "zone": "The Drowned City", "main": true,
-          "title": { "pt": "A Cidade Afogada", "en": "The Drowned City" },
-          "steps": { "pt": "Abra as Matlan Waterways e entre na Drowned City. Vá para Apex of Filth e Molten Vault.", "en": "Open the Matlan Waterways and enter the Drowned City. Go to the Apex of Filth and the Molten Vault." } },
-        { "id": "a3q8", "zone": "The Apex of Filth", "main": true,
-          "title": { "pt": "A Rainha da Imundície", "en": "The Queen of Filth" },
-          "steps": { "pt": "Mate a Queen of Filth.", "en": "Kill the Queen of Filth." } },
-        { "id": "a3q9", "zone": "Temple of Kopec", "main": true,
-          "title": { "pt": "Templo de Kopec", "en": "Temple of Kopec" },
-          "steps": { "pt": "Suba o templo e mate Ketzuli. Depois use a máquina do tempo para Utzaal.", "en": "Climb the temple and kill Ketzuli. Then use the time machine to reach Utzaal." } },
-        { "id": "a3q10", "zone": "Utzaal", "main": true,
-          "title": { "pt": "Utzaal", "en": "Utzaal" },
-          "steps": { "pt": "Mate Viper Napuatzi e siga por Aggorat.", "en": "Kill Viper Napuatzi and continue through Aggorat." } },
-        { "id": "a3q11", "zone": "The Black Chambers", "main": true,
-          "title": { "pt": "O Machinarium de Doryani", "en": "Doryani's Machinarium" },
-          "steps": { "pt": "Derrote Doryani nas Black Chambers.", "en": "Defeat Doryani in the Black Chambers." } }
+        {
+          "id": "a3q1",
+          "zone": "Sandswept Marsh",
+          "main": true,
+          "title": {
+            "pt": "O Pântano",
+            "en": "The Marsh"
+          },
+          "steps": {
+            "pt": "Atravesse o Sandswept Marsh até o Acampamento do Zigurate.",
+            "en": "Cross the Sandswept Marsh to the Ziggurat Encampment."
+          }
+        },
+        {
+          "id": "a3q2",
+          "zone": "Jungle Ruins",
+          "main": true,
+          "title": {
+            "pt": "Ruínas da Selva",
+            "en": "Jungle Ruins"
+          },
+          "steps": {
+            "pt": "Mate Mighty Silverfist e abra caminho para Venom Crypts e Chimeral Wetlands.",
+            "en": "Kill Mighty Silverfist and open the way to the Venom Crypts and Chimeral Wetlands."
+          }
+        },
+        {
+          "id": "a3q3",
+          "zone": "The Venom Crypts",
+          "main": false,
+          "title": {
+            "pt": "Os Mortos Rastejantes",
+            "en": "The Slithering Dead"
+          },
+          "steps": {
+            "pt": "Pegue o veneno nas Venom Crypts e leve ao acampamento.",
+            "en": "Get the venom in the Venom Crypts and bring it to camp."
+          }
+        },
+        {
+          "id": "a3q4",
+          "zone": "Chimeral Wetlands",
+          "main": true,
+          "title": {
+            "pt": "Charcos Quiméricos",
+            "en": "Chimeral Wetlands"
+          },
+          "steps": {
+            "pt": "Mate Xyclucian. Aqui fica a entrada do Trial of Chaos (ascensão).",
+            "en": "Kill Xyclucian. The Trial of Chaos (ascendancy) entrance is here."
+          }
+        },
+        {
+          "id": "a3q5",
+          "zone": "Jiquani's Sanctum",
+          "main": true,
+          "title": {
+            "pt": "A Máquina de Jiquani",
+            "en": "Jiquani's Machine"
+          },
+          "steps": {
+            "pt": "Ligue os geradores no Machinarium (Blackjaw) e mate Zicoatl no Sanctum.",
+            "en": "Power the generators in the Machinarium (Blackjaw) and kill Zicoatl in the Sanctum."
+          }
+        },
+        {
+          "id": "a3q6",
+          "zone": "The Azak Bog",
+          "main": false,
+          "title": {
+            "pt": "O Pântano de Azak",
+            "en": "The Azak Bog"
+          },
+          "steps": {
+            "pt": "Mate Ignagduk no Azak Bog.",
+            "en": "Kill Ignagduk in the Azak Bog."
+          }
+        },
+        {
+          "id": "a3q7",
+          "zone": "The Drowned City",
+          "main": true,
+          "title": {
+            "pt": "A Cidade Afogada",
+            "en": "The Drowned City"
+          },
+          "steps": {
+            "pt": "Abra as Matlan Waterways e entre na Drowned City. Vá para Apex of Filth e Molten Vault.",
+            "en": "Open the Matlan Waterways and enter the Drowned City. Go to the Apex of Filth and the Molten Vault."
+          }
+        },
+        {
+          "id": "a3q8",
+          "zone": "The Apex of Filth",
+          "main": true,
+          "title": {
+            "pt": "A Rainha da Imundície",
+            "en": "The Queen of Filth"
+          },
+          "steps": {
+            "pt": "Mate a Queen of Filth.",
+            "en": "Kill the Queen of Filth."
+          }
+        },
+        {
+          "id": "a3q9",
+          "zone": "Temple of Kopec",
+          "main": true,
+          "title": {
+            "pt": "Templo de Kopec",
+            "en": "Temple of Kopec"
+          },
+          "steps": {
+            "pt": "Suba o templo e mate Ketzuli. Depois use a máquina do tempo para Utzaal.",
+            "en": "Climb the temple and kill Ketzuli. Then use the time machine to reach Utzaal."
+          }
+        },
+        {
+          "id": "a3q10",
+          "zone": "Utzaal",
+          "main": true,
+          "title": {
+            "pt": "Utzaal",
+            "en": "Utzaal"
+          },
+          "steps": {
+            "pt": "Mate Viper Napuatzi e siga por Aggorat.",
+            "en": "Kill Viper Napuatzi and continue through Aggorat."
+          }
+        },
+        {
+          "id": "a3q11",
+          "zone": "The Black Chambers",
+          "main": true,
+          "title": {
+            "pt": "O Machinarium de Doryani",
+            "en": "Doryani's Machinarium"
+          },
+          "steps": {
+            "pt": "Derrote Doryani nas Black Chambers.",
+            "en": "Defeat Doryani in the Black Chambers."
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "r3-1",
+          "zone": "Jungle Ruins",
+          "how": {
+            "pt": "Mate Mighty Silverfist",
+            "en": "Kill Mighty Silverfist"
+          },
+          "reward": {
+            "pt": "+2 pontos de passiva",
+            "en": "+2 passive points"
+          },
+          "kind": "points"
+        },
+        {
+          "id": "r3-2",
+          "zone": "The Azak Bog",
+          "how": {
+            "pt": "Mate Ignagduk e use o Gemrot Skull",
+            "en": "Kill Ignagduk and use the Gemrot Skull"
+          },
+          "reward": {
+            "pt": "+30 Spirit",
+            "en": "+30 Spirit"
+          },
+          "kind": "spirit"
+        },
+        {
+          "id": "r3-3",
+          "zone": "The Venom Crypts",
+          "how": {
+            "pt": "Entregue o Venom Vial à Servi",
+            "en": "Deliver the Venom Vial to Servi"
+          },
+          "reward": {
+            "pt": "Escolha permanente: stun, ailment ou regen de mana",
+            "en": "Permanent choice: stun, ailment or mana regen"
+          },
+          "kind": "choice"
+        },
+        {
+          "id": "r3-4",
+          "zone": "Jiquani's Machinarium",
+          "how": {
+            "pt": "Mate Blackjaw e use o Flame Core",
+            "en": "Kill Blackjaw and use the Flame Core"
+          },
+          "reward": {
+            "pt": "+10% resist. ao fogo",
+            "en": "+10% Fire Resistance"
+          },
+          "kind": "res"
+        },
+        {
+          "id": "r3-5",
+          "zone": "The Molten Vault",
+          "how": {
+            "pt": "Mate Mektul e fale com Oswald",
+            "en": "Kill Mektul and talk to Oswald"
+          },
+          "reward": {
+            "pt": "Libera a bancada de reforge",
+            "en": "Unlocks the Reforging Bench"
+          },
+          "kind": "other"
+        },
+        {
+          "id": "r3-6",
+          "zone": "Utzaal",
+          "how": {
+            "pt": "Sacrifique o Sacrificial Heart no altar (Utzaal/Aggorat)",
+            "en": "Sacrifice the Sacrificial Heart at the altar (Utzaal/Aggorat)"
+          },
+          "reward": {
+            "pt": "+2 pontos de passiva",
+            "en": "+2 passive points"
+          },
+          "kind": "points"
+        }
       ]
     },
     {
-      "id": "act4", "code": "G4",
-      "name": { "pt": "Ato 4", "en": "Act 4", "es": "Acto 4" },
+      "id": "act4",
+      "code": "G4",
+      "name": {
+        "pt": "Ato 4",
+        "en": "Act 4",
+        "es": "Acto 4"
+      },
       "region": "Kingsmarch",
       "verify": true,
-      "zones": ["Kingsmarch", "Isle of Kin", "Volcanic Warrens", "Kedge Bay", "Journey's End", "Whakapanu Island", "Abandoned Prison", "Solitary Confinement", "Shrike Island", "Eye of Hinekora", "Halls of the Dead", "Trial of the Ancestors", "Arastas", "The Excavation", "Ngakanu", "Heart of the Tribe"],
+      "zones": [
+        {
+          "name": "Kingsmarch"
+        },
+        {
+          "name": "Isle of Kin"
+        },
+        {
+          "name": "Volcanic Warrens"
+        },
+        {
+          "name": "Kedge Bay"
+        },
+        {
+          "name": "Journey's End"
+        },
+        {
+          "name": "Whakapanu Island"
+        },
+        {
+          "name": "Abandoned Prison"
+        },
+        {
+          "name": "Solitary Confinement"
+        },
+        {
+          "name": "Shrike Island"
+        },
+        {
+          "name": "Eye of Hinekora"
+        },
+        {
+          "name": "Halls of the Dead"
+        },
+        {
+          "name": "Trial of the Ancestors"
+        },
+        {
+          "name": "Arastas"
+        },
+        {
+          "name": "The Excavation"
+        },
+        {
+          "name": "Ngakanu"
+        },
+        {
+          "name": "Heart of the Tribe"
+        }
+      ],
       "quests": [
-        { "id": "a4q1", "zone": "Kingsmarch", "main": true,
-          "title": { "pt": "Chegada a Kingsmarch", "en": "Arrival at Kingsmarch" },
-          "steps": { "pt": "Use o navio em Kingsmarch para navegar entre as ilhas.", "en": "Use the ship in Kingsmarch to sail between the islands." } },
-        { "id": "a4q2", "zone": null, "main": true,
-          "title": { "pt": "Explorar as ilhas", "en": "Explore the islands" },
-          "steps": { "pt": "Complete as ilhas pelo mapa de navegação. (Confira e edite esta lista em quests.json.)", "en": "Complete the islands via the sailing map. (Check and edit this list in quests.json.)" } }
+        {
+          "id": "a4q1",
+          "zone": "Kingsmarch",
+          "main": true,
+          "title": {
+            "pt": "Chegada a Kingsmarch",
+            "en": "Arrival at Kingsmarch"
+          },
+          "steps": {
+            "pt": "Use o navio em Kingsmarch para navegar entre as ilhas.",
+            "en": "Use the ship in Kingsmarch to sail between the islands."
+          }
+        },
+        {
+          "id": "a4q2",
+          "zone": null,
+          "main": true,
+          "title": {
+            "pt": "Explorar as ilhas",
+            "en": "Explore the islands"
+          },
+          "steps": {
+            "pt": "Complete as ilhas pelo mapa de navegação. (Confira e edite esta lista em quests.json.)",
+            "en": "Complete the islands via the sailing map. (Check and edit this list in quests.json.)"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "r4-1",
+          "zone": "Journey's End",
+          "how": {
+            "pt": "Mate Omniphobia e volte ao Tujen",
+            "en": "Kill Omniphobia and return to Tujen"
+          },
+          "reward": {
+            "pt": "+2 pontos de passiva",
+            "en": "+2 passive points"
+          },
+          "kind": "points"
+        },
+        {
+          "id": "r4-2",
+          "zone": "Eye of Hinekora",
+          "how": {
+            "pt": "Preste respeito no Silent Hall",
+            "en": "Pay respects in the Silent Hall"
+          },
+          "reward": {
+            "pt": "+5% de mana máxima",
+            "en": "+5% maximum Mana"
+          },
+          "kind": "other"
+        },
+        {
+          "id": "r4-3",
+          "zone": "Whakapanu Island",
+          "how": {
+            "pt": "Mate o tubarão e volte ao barco Karui",
+            "en": "Kill the shark and return to the Karui boat"
+          },
+          "reward": {
+            "pt": "Escolha permanente: Kaom ou Rakiata",
+            "en": "Permanent choice: Kaom or Rakiata"
+          },
+          "kind": "choice"
+        },
+        {
+          "id": "r4-4",
+          "zone": "Halls of the Dead",
+          "how": {
+            "pt": "Complete os 3 testes",
+            "en": "Complete the 3 tests"
+          },
+          "reward": {
+            "pt": "Escolha permanente: resistência ou atributo",
+            "en": "Permanent choice: resistance or attribute"
+          },
+          "kind": "choice"
+        },
+        {
+          "id": "r4-5",
+          "zone": "Trial of the Ancestors",
+          "how": {
+            "pt": "Mate Yama the White",
+            "en": "Kill Yama the White"
+          },
+          "reward": {
+            "pt": "+2 pontos de passiva",
+            "en": "+2 passive points"
+          },
+          "kind": "points"
+        },
+        {
+          "id": "r4-6",
+          "zone": "Abandoned Prison",
+          "how": {
+            "pt": "Ache a Goddess of Justice",
+            "en": "Find the Goddess of Justice"
+          },
+          "reward": {
+            "pt": "Recuperação de vida ou mana dos frascos (trocável)",
+            "en": "Flask life or mana recovery (swappable)"
+          },
+          "kind": "choice"
+        }
       ]
     },
     {
-      "id": "interludes", "code": null,
-      "name": { "pt": "Interlúdios", "en": "Interludes", "es": "Interludios" },
-      "region": "",
+      "id": "interludes",
+      "code": null,
+      "name": {
+        "pt": "Interlúdios",
+        "en": "Interludes",
+        "es": "Interludios"
+      },
+      "region": "Interlúdios",
       "verify": true,
-      "zones": [],
+      "zones": [
+        {
+          "name": "Khari Crossing"
+        },
+        {
+          "name": "Skullmaw Stairway"
+        },
+        {
+          "name": "Qimah"
+        },
+        {
+          "name": "Kriar Village"
+        },
+        {
+          "name": "Howling Caves"
+        },
+        {
+          "name": "Wolvenhold"
+        }
+      ],
       "quests": [
-        { "id": "iq1", "zone": null, "main": true,
-          "title": { "pt": "Interlúdios", "en": "Interludes" },
-          "steps": { "pt": "Adicione aqui as zonas e missões dos interlúdios (edite quests.json).", "en": "Add interlude zones and quests here (edit quests.json)." } }
+        {
+          "id": "iq1",
+          "zone": null,
+          "main": true,
+          "title": {
+            "pt": "Interlúdios",
+            "en": "Interludes"
+          },
+          "steps": {
+            "pt": "Adicione aqui as zonas e missões dos interlúdios (edite quests.json).",
+            "en": "Add interlude zones and quests here (edit quests.json)."
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "ri-1",
+          "zone": "Khari Crossing",
+          "how": {
+            "pt": "Mate Akthi e Anundr",
+            "en": "Kill Akthi and Anundr"
+          },
+          "reward": {
+            "pt": "+2 pontos de passiva",
+            "en": "+2 passive points"
+          },
+          "kind": "points"
+        },
+        {
+          "id": "ri-2",
+          "zone": "Skullmaw Stairway",
+          "how": {
+            "pt": "Use o Molten One's Gift no Molten Shrine",
+            "en": "Use the Molten One's Gift at the Molten Shrine"
+          },
+          "reward": {
+            "pt": "+5% de vida máxima",
+            "en": "+5% maximum Life"
+          },
+          "kind": "life"
+        },
+        {
+          "id": "ri-3",
+          "zone": "Qimah",
+          "how": {
+            "pt": "Ative os 7 pilares escondidos",
+            "en": "Activate the 7 hidden pillars"
+          },
+          "reward": {
+            "pt": "Bênção de Orbala à escolha (trocável)",
+            "en": "Orbala boon of choice (swappable)"
+          },
+          "kind": "choice"
+        },
+        {
+          "id": "ri-4",
+          "zone": "Kriar Village",
+          "how": {
+            "pt": "Mate Lythara e use o Gemcrust Skull",
+            "en": "Kill Lythara and use the Gemcrust Skull"
+          },
+          "reward": {
+            "pt": "+40 Spirit",
+            "en": "+40 Spirit"
+          },
+          "kind": "spirit"
+        },
+        {
+          "id": "ri-5",
+          "zone": "Howling Caves",
+          "how": {
+            "pt": "Mate o Abominable Yeti e devolva as Icy Tusks à Hilda",
+            "en": "Kill the Abominable Yeti, return the Icy Tusks to Hilda"
+          },
+          "reward": {
+            "pt": "+2 pontos de passiva",
+            "en": "+2 passive points"
+          },
+          "kind": "points"
+        },
+        {
+          "id": "ri-6",
+          "zone": "Wolvenhold",
+          "how": {
+            "pt": "Mate Oswin e use o Warden's Ledger",
+            "en": "Kill Oswin and use the Warden's Ledger"
+          },
+          "reward": {
+            "pt": "+2 pontos de passiva",
+            "en": "+2 passive points"
+          },
+          "kind": "points"
+        },
+        {
+          "id": "ri-7",
+          "zone": "Kingsmarch",
+          "how": {
+            "pt": "Depois de todos os interlúdios, fale com o Hooded One",
+            "en": "After all interludes, talk to the Hooded One"
+          },
+          "reward": {
+            "pt": "+2 pontos de passiva",
+            "en": "+2 passive points"
+          },
+          "kind": "points"
+        }
       ]
     },
     {
-      "id": "act5", "code": "G5",
-      "name": { "pt": "Ato 5 (1.0)", "en": "Act 5 (1.0)", "es": "Acto 5 (1.0)" },
+      "id": "act5",
+      "code": "G5",
+      "name": {
+        "pt": "Ato 5 (1.0)",
+        "en": "Act 5 (1.0)",
+        "es": "Acto 5 (1.0)"
+      },
       "region": "Oriath",
       "comingSoon": true,
       "zones": [],
       "quests": []
     },
     {
-      "id": "act6", "code": "G6",
-      "name": { "pt": "Ato 6 (1.0)", "en": "Act 6 (1.0)", "es": "Acto 6 (1.0)" },
+      "id": "act6",
+      "code": "G6",
+      "name": {
+        "pt": "Ato 6 (1.0)",
+        "en": "Act 6 (1.0)",
+        "es": "Acto 6 (1.0)"
+      },
       "region": "Oriath",
       "comingSoon": true,
       "zones": [],
       "quests": []
     }
-  ]
+  ],
+  "rewardsSource": "expcarry.com e mobalytics.gg (checklist 0.5), conferido em 12/2026"
 }
